@@ -343,6 +343,7 @@ ifeq ($(TW_INCLUDE_CRYPTO), true)
         android.hardware.oemlock@1.0 libf2fs_sparseblock libbinder libbinder_ndk \
         libandroidicu.recovery \
         android.hardware.gatekeeper@1.0 \
+        android.hardware.gatekeeper-V1-ndk_platform \
         android.hardware.weaver@1.0 \
         android.frameworks.stats@1.0 \
         android.security.maintenance-ndk_platform \
